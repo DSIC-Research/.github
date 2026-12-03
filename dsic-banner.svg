@@ -1,73 +1,68 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1800" height="600" viewBox="0 0 1800 600">
 <defs>
-  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#030812"/>
-    <stop offset="0.5" stop-color="#071426"/>
-    <stop offset="1" stop-color="#020711"/>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#101820"/>
+    <stop offset=".5" stop-color="#17232d"/>
+    <stop offset="1" stop-color="#0b121a"/>
   </linearGradient>
-  <linearGradient id="accent" x1="0" x2="1">
-    <stop stop-color="#164b79"/>
-    <stop offset=".5" stop-color="#58a9e5"/>
-    <stop offset="1" stop-color="#164b79"/>
+  <linearGradient id="line" x1="0" x2="1">
+    <stop stop-color="#45677e" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#83a9bf"/>
+    <stop offset="1" stop-color="#45677e" stop-opacity="0"/>
   </linearGradient>
-  <pattern id="grid" width="55" height="55" patternUnits="userSpaceOnUse">
-    <path d="M55 0H0V55" fill="none" stroke="#31506c" stroke-width="1" opacity=".13"/>
+  <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+    <path d="M48 0H0V48" fill="none" stroke="#9bb2c2" stroke-opacity=".055"/>
   </pattern>
 </defs>
 
-<!-- Background -->
-<rect width="1800" height="600" fill="url(#background)"/>
+<!-- Full background -->
+<rect width="1800" height="600" fill="url(#bg)"/>
 <rect width="1800" height="600" fill="url(#grid)"/>
 
-<!-- Geometric details -->
-<path d="M0 0H420L0 420Z" fill="#102b46" opacity=".24"/>
-<path d="M1800 600H1380L1800 180Z" fill="#102b46" opacity=".22"/>
+<!-- Subtle symmetrical geometry -->
+<g fill="none" stroke="#64849a" stroke-opacity=".18">
+  <circle cx="900" cy="300" r="245"/>
+  <circle cx="900" cy="300" r="265"/>
+  <path d="M0 110H1800M0 490H1800"/>
+  <path d="M180 0L420 600M1620 0L1380 600"/>
+</g>
 
-<path d="M0 110L110 0M0 160L160 0"
-      stroke="#28547b" stroke-width="2" opacity=".5" fill="none"/>
-
-<path d="M1800 440L1640 600M1800 490L1690 600"
-      stroke="#28547b" stroke-width="2" opacity=".5" fill="none"/>
-
-<!-- Central composition -->
-<g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
-
-  <text x="900" y="215"
-        fill="#f1f5f9"
-        font-size="35"
+<!-- Centered typography -->
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+  <text x="900" y="205"
+        fill="#c6d3dc"
+        font-size="29"
         font-weight="400"
         letter-spacing="12">
     DIGITAL SECURITY
   </text>
 
-  <text x="900" y="290"
-        fill="#ffffff"
-        font-size="57"
+  <text x="900" y="285"
+        fill="#f3f6f8"
+        font-size="58"
         font-weight="600"
-        letter-spacing="4">
+        letter-spacing="3">
     INVESTIGATION CENTER
   </text>
 
   <text x="900" y="355"
-        fill="#58a9e5"
-        font-size="37"
+        fill="#80a9c2"
+        font-size="34"
         font-weight="600"
-        letter-spacing="13">
+        letter-spacing="15">
     D S I C
   </text>
 
-  <line x1="550" y1="395" x2="1250" y2="395"
-        stroke="url(#accent)" stroke-width="2"/>
+  <rect x="650" y="390" width="500" height="2" fill="url(#line)"/>
 
-  <text x="900" y="445"
-        fill="#b5c3d1"
-        font-size="19"
+  <text x="900" y="440"
+        fill="#a9bac6"
+        font-size="18"
         letter-spacing="7">
     RESEARCH  •  ANALYSIS  •  AWARENESS
   </text>
-
 </g>
 
-<!-- Bottom accent -->
-<rect x="0" y="594" width="1800" height="6" fill="url(#accent)"/>
+<!-- Fine bottom edge -->
+<rect x="0" y="596" width="1800" height="4" fill="#527b96" opacity=".8"/>
 </svg>
