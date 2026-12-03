@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="600" viewBox="0 0 1800 600">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1">
+    <stop stop-color="#030914"/>
+    <stop offset="1" stop-color="#071a30"/>
+  </linearGradient>
+  <linearGradient id="blue">
+    <stop stop-color="#1765a5"/>
+    <stop offset="1" stop-color="#65b7ed"/>
+  </linearGradient>
+  <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+    <path d="M50 0H0V50" fill="none" stroke="#23415d" stroke-width="1" opacity=".22"/>
+  </pattern>
+</defs>
+
+<rect width="1800" height="600" fill="url(#bg)"/>
+<rect width="1800" height="600" fill="url(#grid)"/>
+
+<path d="M0 0H420L0 420Z" fill="#102a45" opacity=".28"/>
+<path d="M0 0H300L0 300" fill="none" stroke="#24547d" stroke-width="3"/>
+<path d="M1800 600H1450L1800 250Z" fill="#102b48" opacity=".35"/>
+<path d="M1800 600H1540L1800 340" fill="none" stroke="#24547d" stroke-width="3"/>
+
+<path d="M1050 150H1710" stroke="#183b5b" stroke-width="1"/>
+<path d="M1050 450H1710" stroke="#183b5b" stroke-width="1"/>
+
+<line x1="1080" y1="180" x2="1080" y2="420" stroke="url(#blue)" stroke-width="3"/>
+
+<g font-family="Arial, Helvetica, sans-serif">
+  <text x="1130" y="245" fill="#f1f5f9" font-size="54" font-weight="600" letter-spacing="5">DIGITAL SECURITY</text>
+  <text x="1130" y="315" fill="#f1f5f9" font-size="54" font-weight="600" letter-spacing="3">INVESTIGATION CENTER</text>
+  <text x="1130" y="385" fill="#4b9edb" font-size="42" font-weight="600" letter-spacing="12">( DSIC )</text>
+  <line x1="1130" y1="425" x2="1700" y2="425" stroke="url(#blue)" stroke-width="2"/>
+  <text x="1130" y="470" fill="#aebdcb" font-size="20" letter-spacing="7">RESEARCH  •  ANALYSIS  •  AWARENESS</text>
+</g>
+
+<rect x="0" y="594" width="1800" height="6" fill="url(#blue)"/>
+</svg>
