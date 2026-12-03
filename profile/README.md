@@ -1,4 +1,4 @@
-![DSIC Official Banner](https://raw.githubusercontent.com/DSIC-Research/.github/main/dsic-banner.svg)
+![DSIC Official Banner](https://raw.githubusercontent.com/DSIC-Research/.github/main/dsic-banner-v2.svg)
 
 <div align="center">
 
