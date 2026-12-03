@@ -2,10 +2,6 @@
 
 <div align="center">
 
-# DIGITAL SECURITY INVESTIGATION CENTER
-
-### DSIC
-
 **Independent research. Responsible analysis. Stronger digital security.**
 
 [![Focus](https://img.shields.io/badge/FOCUS-Digital%20Security-163A5F?style=for-the-badge)](https://github.com/DSIC-Research)
