@@ -1,44 +1,60 @@
 # Contributing to DSIC
 
-Thank you for your interest in contributing to the Digital Security Investigation Center (DSIC).
-
-DSIC welcomes constructive contributions that support cybersecurity research, digital security, OSINT, and responsible technical analysis.
+DSIC welcomes constructive contributions that support cybersecurity research, defensive security, open-source development, and responsible technical analysis.
 
 ## 1. Areas of Contribution
 
 Contributions may include:
 
-- Cybersecurity research and technical analysis
-- Open-Source Intelligence (OSINT)
-- Security documentation and educational resources
-- Research publications and reports
-- Tools, scripts, and technical projects
-- Documentation improvements and corrections
+- Open-source cybersecurity and defensive-security tools.
+- Cybersecurity research, technical articles, and publications.
+- Analysis of significant cybersecurity incidents and emerging threats.
+- Defensive monitoring and service-availability measurement systems.
+- Security documentation and educational resources.
+- Documentation improvements and project maintenance.
 
 ## 2. Contribution Guidelines
 
-All contributions should:
+All contributions should be:
 
-- Be relevant to DSIC's areas of focus.
-- Provide accurate, verifiable, and clearly presented information.
-- Include references and sources where appropriate.
-- Respect applicable laws, privacy, and intellectual property rights.
-- Avoid misleading claims, fabricated findings, and unsupported conclusions.
-- Follow responsible security research practices.
+- Relevant to DSIC's areas of focus.
+- Technically accurate and evidence-based.
+- Clearly documented and appropriately scoped.
+- Supported by reliable references where applicable.
+- Respectful of privacy, intellectual property, and applicable laws.
+- Consistent with responsible security research practices.
 
-## 3. Submitting Contributions
+## 3. Monitoring and Assessment Safeguards
 
-For repositories that accept external contributions, contributors should:
+Monitoring projects must distinguish between:
+
+- Publicly observable service-availability checks.
+- Passive collection of publicly available security signals.
+- Active security testing and assessment.
+
+Monitoring must use a documented asset scope, reasonable request rates, and appropriate safeguards.
+
+Active testing of systems not owned by DSIC requires valid authorization from the relevant owner or an authorized representative, together with a documented scope.
+
+Do not introduce intrusive checks, exploitation, credential testing, or attempts to access private data without explicit authorization.
+
+Security notifications must be evidence-based, avoid unnecessary disclosure of sensitive information, and use verified contact channels where possible.
+
+## 4. Submitting Contributions
+
+For repositories that accept external contributions:
 
 1. Review the repository's README and existing documentation.
 2. Check for existing issues or discussions related to the proposed contribution.
-3. Clearly describe the purpose and scope of their changes.
-4. Provide relevant references, technical details, or supporting evidence.
+3. Clearly describe the purpose, behavior, and scope of your changes.
+4. Include relevant references, technical details, or supporting evidence.
 5. Submit changes through a Pull Request when enabled.
 
-Contributions may be reviewed for technical accuracy, relevance, quality, and compliance with project guidelines.
+Contributions may be reviewed for relevance, technical accuracy, quality, and compliance with project guidelines.
 
-## 4. Security and Responsible Research
+DSIC may request modifications, accept, or decline contributions. Submission does not guarantee acceptance or publication.
+
+## 5. Security and Responsible Research
 
 Contributors must not:
 
@@ -47,21 +63,22 @@ Contributors must not:
 - Publish credentials, secrets, or personal information.
 - Introduce malicious code or intentionally harmful functionality.
 - Present unverified security findings as confirmed facts.
+- Perform actions intended to disrupt services or compromise systems.
 
 For vulnerability reporting, refer to [SECURITY.md](SECURITY.md).
 
-## 5. Documentation and Research Quality
+## 6. Documentation and Research Quality
 
 Research materials should distinguish between:
 
-- Verified facts
-- Technical observations
-- Analysis and interpretation
-- Assumptions and limitations
+- Verified facts.
+- Technical observations.
+- Analysis and interpretation.
+- Assumptions and limitations.
 
-Citations should be provided whenever external sources are used. Contributors should make reasonable efforts to ensure that sources are reliable and accessible.
+Cite reliable and accessible sources whenever external information is used.
 
-## 6. Intellectual Property
+## 7. Intellectual Property
 
 Contributors must have the necessary rights or permissions to submit their work.
 
@@ -69,15 +86,13 @@ Third-party materials must be properly attributed and used in accordance with th
 
 Submitting a contribution does not automatically transfer ownership of the contributor's intellectual property to DSIC.
 
-## 7. Review Process
+## 8. Scope and Organizational Status
 
-DSIC may review, request modifications to, accept, or decline contributions based on their relevance, quality, technical accuracy, and compliance with applicable guidelines.
+DSIC is an independent initiative. These guidelines do not establish formal membership, employment, accreditation, or institutional affiliation.
 
-Submission of a contribution does not guarantee acceptance or publication.
+Future monitoring, reporting, or protection services are subject to separate operational, privacy, authorization, and security procedures.
 
-## 8. Scope and Status
-
-DSIC is an independent initiative. These guidelines describe contribution expectations and do not establish formal membership, employment, accreditation, or institutional affiliation.
+These guidelines do not authorize testing of third-party systems.
 
 ## 9. Updates
 
